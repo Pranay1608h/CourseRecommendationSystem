@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Course Recommendation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="main-title">Course Recommendation System</h1>
+
+<div class="card">
+
+<div class="tabs">
+<button onclick="showLogin()">Login</button>
+<button onclick="showRegister()">Register</button>
+</div>
+
+<div id="loginBox">
+<input id="loginUser" placeholder="Username">
+<input id="loginPass" type="password" placeholder="Password">
+<button class="primary" onclick="login()">Login</button>
+</div>
+
+<div id="registerBox" style="display:none">
+<input id="regUser" placeholder="Username">
+<input id="regPass" type="password" placeholder="Password">
+<button class="primary" onclick="register()">Register</button>
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

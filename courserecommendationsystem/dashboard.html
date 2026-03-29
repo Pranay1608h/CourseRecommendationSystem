@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top-bar">
+<h2>Dashboard</h2>
+<button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>Enter Your Skills</h3>
+<input id="skills" placeholder="java, html, dbms">
+<button class="primary" onclick="recommend()">Get Recommendations</button>
+</div>
+
+<div id="courses" class="card"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
